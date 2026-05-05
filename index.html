@@ -1,0 +1,653 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="CV PRISM - AI Powered CV Intelligence. Parse resumes in seconds with private, on-prem AI." />
+  <title>CV PRISM - AI Powered CV Intelligence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="ambient">
+    <span class="orb orb-a"></span>
+    <span class="orb orb-b"></span>
+    <span class="orb orb-c"></span>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="CV PRISM home">
+        <span class="brand-mark">CP</span>
+        <span class="brand-text">CV PRISM</span>
+      </a>
+      <nav class="top-nav" aria-label="Primary">
+        <a href="#intro">Overview</a>
+        <a href="#section-1">Onboarding</a>
+        <a href="#section-2">Features</a>
+        <a href="#section-3">Demo</a>
+        <a href="#section-4">Releases</a>
+        <a href="#section-5">FAQ</a>
+        <a href="#section-6">Slides</a>
+        <a href="#section-7">Compare</a>
+      </nav>
+      <a class="btn btn-sm" href="#start">Get Started</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="section section-hero reveal">
+      <div class="container">
+        <article class="glass hero-card">
+          <p class="eyebrow"><span class="live-dot"></span> AI-POWERED RECRUITER INTELLIGENCE</p>
+          <h1>CV PRISM - Transform Resume Screening in Seconds</h1>
+          <p class="lead">Skip the manual CV review. Parse any resume in 5–30 seconds, get structured candidate profiles, and ask follow-up questions in plain English. Built for recruiting teams that value speed, consistency, and privacy.</p>
+          <p class="lead lead-tight">Everything stays on your network. No resume data leaves your servers.</p>
+          <ul class="hero-bullets">
+            <li>Fast mode in 5 seconds for high-volume screening</li>
+            <li>Confidence score (0–1) on every parse for quality flagging</li>
+            <li>GDPR fields captured automatically</li>
+            <li>Ask the AI follow-up questions in plain English</li>
+          </ul>
+          <div class="hero-actions">
+            <a class="btn" href="#intro">Start with the Briefing</a>
+            <a class="btn btn-ghost" href="#section-1">Jump to Onboarding</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="intro" class="section reveal">
+      <div class="container">
+        <details class="glass expander" open>
+          <summary class="expander-summary">
+            <span class="section-label">Introduction</span>
+            <h2>Why CV PRISM Transforms Recruiting Workflows</h2>
+            <p>Leadership briefing and recruiting team overview. 5-minute presentation with slides and speaker notes.</p>
+          </summary>
+          <div class="expander-content">
+            <h3>The Problem We're Solving</h3>
+            <div class="problem-highlight glass">
+              <p><strong>Reading CVs manually is slow and inconsistent.</strong></p>
+              <ul>
+                <li>Average recruiter spends <strong>7–10 minutes</strong> reviewing one resume</li>
+                <li>Every recruiter extracts different details in different formats</li>
+                <li>GDPR fields require separate manual data entry</li>
+                <li>Non-English resumes create translation delays</li>
+              </ul>
+            </div>
+
+            <h3>What CV PRISM Does</h3>
+            <div class="solution-highlight glass">
+              <ul>
+                <li>Reads PDF, Word, and plain text resumes automatically</li>
+                <li>Extracts 30+ structured fields: skills, salary, availability, GDPR consent, and more</li>
+                <li>Auto-translates non-English resumes to English</li>
+                <li>All processing stays on internal servers — zero external data transfer</li>
+              </ul>
+            </div>
+
+            <h3>Three Modes for Every Situation</h3>
+            <div class="modes-grid">
+              <div class="mode-box glass">
+                <h4>Fast</h4>
+                <p class="timing">~5 seconds</p>
+                <p>Name, contact info, job title</p>
+                <p class="usecase">Quick identity check, high-volume screening</p>
+              </div>
+              <div class="mode-box glass active">
+                <h4>Normal</h4>
+                <p class="timing">~15 seconds</p>
+                <p>Full profile: skills, salary, availability, GDPR</p>
+                <p class="usecase">Everyday candidate profiling (recommended default)</p>
+              </div>
+              <div class="mode-box glass">
+                <h4>Advanced</h4>
+                <p class="timing">~30 seconds</p>
+                <p>Full profile + complete work history and education</p>
+                <p class="usecase">Interview prep, shortlist building</p>
+              </div>
+            </div>
+
+            <h3>Chat with the Resume — In Plain English</h3>
+            <div class="example-box glass">
+              <p class="example-label">Example questions:</p>
+              <ul>
+                <li>"Has this person led a team?"</li>
+                <li>"What's their notice period?"</li>
+                <li>"Do they have SAP experience?"</li>
+                <li>"Are they open to relocation?"</li>
+              </ul>
+              <p class="example-note">Answers based solely on the uploaded resume. No guessing, no fabrication.</p>
+            </div>
+
+            <h3>Built-In Compliance and Privacy</h3>
+            <div class="compliance-grid">
+              <div class="stat glass">
+                <p class="stat-label">Data Transfer</p>
+                <h4>0 external hops</h4>
+              </div>
+              <div class="stat glass">
+                <p class="stat-label">Model Runtime</p>
+                <h4>On-prem only</h4>
+              </div>
+              <div class="stat glass">
+                <p class="stat-label">GDPR Fields</p>
+                <h4>Auto-captured</h4>
+              </div>
+              <div class="stat glass">
+                <p class="stat-label">Extraction Quality</p>
+                <h4>Confidence-scored</h4>
+              </div>
+            </div>
+
+            <h3>Next Steps</h3>
+            <ol class="next-steps-list">
+              <li>Access the tool at the internal URL.</li>
+              <li>Try Normal mode on your next five incoming CVs.</li>
+              <li>Share feedback with the team contact by target date.</li>
+              <li>For portal embed, raise a ticket with IT — one-day setup.</li>
+            </ol>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section id="section-1" class="section reveal">
+      <div class="container">
+        <details class="glass expander" open>
+          <summary class="expander-summary">
+            <span class="section-label">Section 1</span>
+            <h2>Onboarding Guide for New Recruiters</h2>
+            <p>5-step walkthrough with real-world examples and pro tips.</p>
+          </summary>
+          <div class="expander-content">
+            <h3>Welcome to the Resume Parser</h3>
+            <p>This guide walks you through everything you need to start using the Resume Parser on your first day.</p>
+
+            <h3>What is it?</h3>
+            <p>The Resume Parser is an AI-powered tool that reads a candidate's CV in any common format and instantly turns it into a clean, structured candidate profile. No more copying and pasting from PDFs. No more decoding messy layouts.</p>
+            <p><strong>Everything stays inside the company.</strong> No resume data is ever sent to an outside service.</p>
+
+            <h3>Step 1 — Open the tool</h3>
+            <p>Navigate to the Resume Parser in your browser. You can also find it embedded directly inside your recruitment portal if your team has already set it up there.</p>
+            <div class="example-inline glass">
+              <strong>Example:</strong> Visit <code>https://internal.company.com/cv-prism</code> or open your CRM and click the CV PRISM widget.
+            </div>
+
+            <h3>Step 2 — Choose your parse depth</h3>
+            <p>Before uploading, pick how much detail you need right now:</p>
+            <div class="modes-comparison glass">
+              <div>
+                <p><strong>Fast (~5 seconds)</strong></p>
+                <p>Gives you the candidate's name, contact details, and current job title. Use this when you're quickly checking whether a resume belongs to the right person before a call.</p>
+                <p class="example">✓ Use for: Phone screening intake, high-volume application reviews</p>
+              </div>
+              <div>
+                <p><strong>Normal (~15 seconds)</strong> ← START HERE</p>
+                <p>Delivers a full profile: skills, salary expectations, location, languages, certifications, availability, and more. This is your everyday go-to.</p>
+                <p class="example">✓ Use for: First-pass screening, candidate evaluation meetings</p>
+              </div>
+              <div>
+                <p><strong>Advanced (~30 seconds)</strong></p>
+                <p>Everything in Normal, plus a full timeline of the candidate's work history and education. Use this before an interview or when preparing a shortlist.</p>
+                <p class="example">✓ Use for: Interview preparation, shortlist finalization</p>
+              </div>
+            </div>
+            <p><strong>Pro tip:</strong> When in doubt, start with <strong>Normal</strong>.</p>
+
+            <h3>Step 3 — Upload the resume</h3>
+            <p>Drag and drop the file onto the upload area, or click to browse. Supported formats: PDF, Word (.docx, .doc), plain text, and Markdown. Files up to 50 MB are accepted.</p>
+            <p>The progress bar fills in real time as the AI reads the resume.</p>
+            <div class="example-inline glass">
+              <strong>Example files:</strong> resume.pdf, CV_2026.docx, john_smith_cv.txt
+            </div>
+
+            <h3>Step 4 — Review the candidate profile</h3>
+            <p>Once parsing is complete, you'll see the structured profile on screen. Fields include:</p>
+            <ul>
+              <li><strong>Name, contact info, location</strong></li>
+              <li><strong>Job title and normalized version</strong> — for clean filtering across your ATS</li>
+              <li><strong>Skills with proficiency levels</strong> — Beginner, Intermediate, Advanced, Expert</li>
+              <li><strong>Salary expectations</strong> — current and expected</li>
+              <li><strong>Notice period and availability</strong> — critical for hiring speed</li>
+              <li><strong>GDPR consent status and retention note</strong> — captured automatically, no manual entry</li>
+              <li><strong>Confidence score (0–1)</strong> — how certain the AI is about its extraction</li>
+            </ul>
+            <div class="example-box glass">
+              <p class="example-label">Example profile snippet:</p>
+              <ul class="profile-example">
+                <li>Name: Sarah Johnson</li>
+                <li>Title: Senior Software Engineer → Normalized: Software Engineer (Senior)</li>
+                <li>Skills: Python (Advanced), AWS (Intermediate), Kubernetes (Advanced)</li>
+                <li>Expected Salary: €85,000–€95,000</li>
+                <li>Notice Period: 2 weeks</li>
+                <li>Confidence Score: 0.94 (high confidence)</li>
+              </ul>
+            </div>
+
+            <h3>Step 5 — Ask follow-up questions</h3>
+            <p>After parsing, use the <strong>AI chat panel</strong> to ask anything about the candidate in plain English.</p>
+            <div class="qa-examples glass">
+              <p class="example-label">Example questions you can ask:</p>
+              <ul>
+                <li>📋 "Does this candidate have experience with SAP?"</li>
+                <li>🏢 "What was their most recent employer?"</li>
+                <li>📍 "Are they open to relocation?"</li>
+                <li>👥 "Has this person managed a team?"</li>
+                <li>💼 "What type of projects did they work on?"</li>
+              </ul>
+              <p class="example-note">The AI answers based <strong>solely</strong> on the resume you just uploaded. No guessing, no external data.</p>
+            </div>
+
+            <h3>Pro Tips for New Users</h3>
+            <ul class="pro-tips glass">
+              <li>❌ <strong>Blank field = not in resume.</strong> The tool never guesses. A blank field is accurate, not a bug.</li>
+              <li>⚡ <strong>Use Fast mode on busy days</strong> when you're doing high-volume screening and only need basic details.</li>
+              <li>🎓 <strong>Run Advanced mode before interviews</strong> so you have the full career timeline in front of you.</li>
+              <li>🌍 <strong>Handles non-English resumes.</strong> The tool auto-detects language and translates to English for consistency.</li>
+            </ul>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section id="section-2" class="section reveal">
+      <div class="container">
+        <details class="glass expander">
+          <summary class="expander-summary">
+            <span class="section-label">Section 2</span>
+            <h2>Feature Summary & ROI</h2>
+            <p>1-page benefit-focused overview with concrete impact examples for team leads and HR managers.</p>
+          </summary>
+          <div class="expander-content">
+            <h3>Resume Parser — What It Does and Why It Matters</h3>
+            <p><strong>One-line summary:</strong> Drop in a CV, get a structured candidate profile in seconds without leaving your workflow.</p>
+
+            <h3>Key Benefits with Impact</h3>
+            <div class="benefits-grid">
+              <div class="benefit-card glass">
+                <h4>⏱️ Save time on every application</h4>
+                <p>What used to take 5–10 minutes of manual reading and data entry now takes 5–30 seconds, depending on depth.</p>
+                <p class="impact">Impact: Process 3x more candidates in the same time</p>
+              </div>
+              <div class="benefit-card glass">
+                <h4>📊 Consistent data, every time</h4>
+                <p>Every recruiter sees the same fields in the same format, regardless of how the original CV was laid out.</p>
+                <p class="impact">Impact: Eliminate recruiter bias and notes inconsistency</p>
+              </div>
+              <div class="benefit-card glass">
+                <h4>💬 Ask questions in plain English</h4>
+                <p>After parsing, chat with the AI about the candidate without hunting through the document yourself.</p>
+                <p class="impact">Impact: 30-second follow-up checks instead of re-reading CVs</p>
+              </div>
+              <div class="benefit-card glass">
+                <h4>✅ Stay GDPR-compliant automatically</h4>
+                <p>Consent status, consent date, and retention notes are captured from the resume and stored with no extra steps.</p>
+                <p class="impact">Impact: Zero manual compliance data entry; audit-ready records</p>
+              </div>
+              <div class="benefit-card glass">
+                <h4>📁 Works on any CV format</h4>
+                <p>PDF, Word, plain text — the tool handles them all without conversion headaches.</p>
+                <p class="impact">Impact: No more PDF extraction tools or manual reformatting</p>
+              </div>
+              <div class="benefit-card glass">
+                <h4>🔒 100% private</h4>
+                <p>All AI processing runs on the company's own servers via Ollama. No resume data ever leaves the network.</p>
+                <p class="impact">Impact: Meets data residency and privacy regulations</p>
+              </div>
+            </div>
+
+            <h3>Before and After Example</h3>
+            <div class="comparison-example glass">
+              <p class="example-label">Manual screening of a single resume:</p>
+              <div class="before-after">
+                <div class="before">
+                  <h4>Before (Manual)</h4>
+                  <ul>
+                    <li>1. Open PDF in Adobe or email</li>
+                    <li>2. Read through 2–3 pages</li>
+                    <li>3. Copy skills, salary, dates into spreadsheet</li>
+                    <li>4. Look up titles in your job taxonomy</li>
+                    <li>5. Ask follow-up question → re-read CV</li>
+                    <li><strong>Total: 8–10 minutes</strong></li>
+                  </ul>
+                </div>
+                <div class="after">
+                  <h4>After (CV PRISM)</h4>
+                  <ul>
+                    <li>1. Drag and drop PDF</li>
+                    <li>2. Select Normal mode</li>
+                    <li>3. Receive structured profile in 15 seconds</li>
+                    <li>4. Ask AI: "Do they have compliance experience?"</li>
+                    <li>5. Get answer in 2 seconds</li>
+                    <li><strong>Total: 18–20 seconds</strong></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <h3>Three Parse Depths</h3>
+            <div class="table-wrap">
+              <table class="compare-table">
+                <thead>
+                  <tr>
+                    <th>Mode</th>
+                    <th>Time</th>
+                    <th>Best for</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>Fast</td><td>~5 s</td><td>High-volume screening, quick identity checks</td></tr>
+                  <tr><td>Normal</td><td>~15 s</td><td>Everyday candidate profiling</td></tr>
+                  <tr><td>Advanced</td><td>~30 s</td><td>Interview prep, shortlist building</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h3>How to Access It</h3>
+            <ul>
+              <li><strong>Standalone web app:</strong> Open in your browser at the internal URL provided by IT.</li>
+              <li><strong>Embedded in your portal:</strong> If your team has installed the widget, it's already in your recruitment system — no new login needed.</li>
+            </ul>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section id="section-3" class="section reveal">
+      <div class="container">
+        <details class="glass expander">
+          <summary class="expander-summary">
+            <span class="section-label">Section 3</span>
+            <h2>Demo Script</h2>
+            <p>Narrated ~5 minute walkthrough for live or recorded demos.</p>
+          </summary>
+          <div class="expander-content">
+            <h3>Live Demo: Resume Parser</h3>
+            <p><em>Narrated walkthrough - approximately 5 minutes</em></p>
+
+            <h3>[SLIDE / SCREEN: Tool homepage]</h3>
+            <p>Welcome. What I'm going to show you today will change how your team handles incoming CVs. This is the Resume Parser, an AI tool that reads any resume and gives you a structured candidate profile in seconds.</p>
+
+            <h3>[ACTION: Select Normal mode from the mode selector]</h3>
+            <p>Before I upload anything, I can choose how deep I want to go. I'm going to pick <strong>Normal</strong>. That gives me the full candidate profile, including skills, salary expectations, availability, and GDPR consent status. It takes about 15 seconds.</p>
+
+            <h3>[ACTION: Drag and drop a PDF resume onto the upload area]</h3>
+            <p>I'll drop this PDF directly onto the page. You can see the progress bar filling in. That's the AI reading and extracting the resume in real time. No waiting for a batch job to run overnight.</p>
+
+            <h3>[SCREEN: Candidate profile appears]</h3>
+            <p>And here's our candidate. Name, contact details, current title, normalized title for clean filtering, skills with proficiency levels, expected salary, notice period, and location.</p>
+            <p>Notice the <strong>confidence score</strong>. It's 0.91 out of 1 in this example, which signals high confidence. If it were lower, I'd know to double-check specific fields.</p>
+            <p>And GDPR is captured too: consent status, date, and retention note from the resume itself, with no manual entry.</p>
+
+            <h3>[ACTION: Type a question in the AI chat panel]</h3>
+            <p>Now here's where it gets really useful. I can ask questions about this candidate in plain English.</p>
+            <p><em>Types: Has this candidate managed a team before?</em></p>
+            <p>The AI reads the resume and answers based only on what's in it. Perfect for first screens when you need quick answers without rereading the whole document.</p>
+
+            <h3>[SCREEN: Switch to Advanced mode, re-upload]</h3>
+            <p>If I need more, for example interview preparation, I switch to <strong>Advanced</strong> mode. Same upload, but now I get full work history and education timeline. About 30 seconds.</p>
+
+            <h3>[CLOSING]</h3>
+            <p>That's the Resume Parser. Fast, accurate, private, and it fits directly into your existing portal. Any questions before we talk about rollout?</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section id="section-4" class="section reveal">
+      <div class="container">
+        <details class="glass expander">
+          <summary class="expander-summary">
+            <span class="section-label">Section 4</span>
+            <h2>Release Notes</h2>
+            <p>Plain-English new, changed, and fixed bullet list (May 2026).</p>
+          </summary>
+          <div class="expander-content">
+            <h3>Resume Parser - What's New (May 2026)</h3>
+
+            <h3>New</h3>
+            <ul>
+              <li><strong>AI Chat</strong> - After parsing any resume, you can ask follow-up questions in plain English from the results screen.</li>
+              <li><strong>Fast parse mode</strong> - New option that extracts name, contact info, and job title in approximately 5 seconds for high-volume screening days.</li>
+              <li><strong>Confidence score</strong> - Every parsed profile includes a 0-1 score showing extraction certainty. Lower scores flag profiles worth a second look.</li>
+              <li><strong>GDPR fields captured automatically</strong> - Consent status, consent date, and data retention notes are extracted directly from the resume for every Normal and Advanced parse.</li>
+              <li><strong>Multilingual resumes</strong> - Auto-detects language and translates all fields to English before showing results.</li>
+              <li><strong>Embeddable widget</strong> - Full parsing experience can be added to any internal recruitment portal with a single script tag and no rebuild.</li>
+            </ul>
+
+            <h3>Changed</h3>
+            <ul>
+              <li><strong>Parse depth is selectable</strong> - Fast (~5 s), Normal (~15 s), and Advanced (~30 s) replace the previous single fixed extraction. Default remains Advanced.</li>
+              <li><strong>Skills include proficiency levels</strong> - Each skill entry can show Beginner, Intermediate, Advanced, or Expert where stated in the resume.</li>
+              <li><strong>Job titles are normalized</strong> - In addition to the title as written, the profile includes a standardized version for consistent search and filtering.</li>
+            </ul>
+
+            <h3>Fixed</h3>
+            <ul>
+              <li>Resumes with complex multi-column PDF layouts extract correctly.</li>
+              <li>Phone numbers are returned in international format consistently.</li>
+            </ul>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section id="section-5" class="section reveal">
+      <div class="container">
+        <details class="glass expander">
+          <summary class="expander-summary">
+            <span class="section-label">Section 5</span>
+            <h2>FAQ</h2>
+            <p>10 questions covering the most common recruiter concerns.</p>
+          </summary>
+          <div class="expander-content">
+            <h3>Frequently Asked Questions - Resume Parser</h3>
+
+            <h4>How long does parsing take?</h4>
+            <ul>
+              <li><strong>Fast</strong> - about 5 seconds (name, contact info, job title)</li>
+              <li><strong>Normal</strong> - about 15 seconds (full candidate profile)</li>
+              <li><strong>Advanced</strong> - about 30 seconds (full profile plus work history and education timeline)</li>
+            </ul>
+
+            <h4>What file types can I upload?</h4>
+            <p>PDF, Word (.docx and .doc), plain text, and Markdown. Files up to 50 MB are supported.</p>
+
+            <h4>What if a field is blank in the results?</h4>
+            <p>It means the information was not in the resume. The tool never guesses or fills in data it did not find.</p>
+
+            <h4>What is the confidence score?</h4>
+            <p>It is a number between 0 and 1 that shows how certain the AI is about extraction quality. A score of 0.9 or above usually means high confidence.</p>
+
+            <h4>Does the tool handle resumes in other languages?</h4>
+            <p>Yes. It automatically detects the language and translates all fields to English before displaying the profile.</p>
+
+            <h4>Is candidate data stored outside the company?</h4>
+            <p>No. All AI processing runs on the company's own servers using Ollama. No resume data is sent to any external cloud provider.</p>
+
+            <h4>Does the tool handle GDPR compliance?</h4>
+            <p>Yes. When a resume includes a data consent statement, the tool captures consent status, consent date, and retention notes automatically.</p>
+
+            <h4>Which parse mode should I use day-to-day?</h4>
+            <p><strong>Normal</strong> is the recommended default for everyday use. Use <strong>Fast</strong> for high-volume screening and <strong>Advanced</strong> before interviews or for shortlist preparation.</p>
+
+            <h4>Can I ask questions about a candidate after parsing?</h4>
+            <p>Yes. Once the profile is on screen, the AI chat panel lets you ask questions in plain English, and responses are based only on the uploaded resume.</p>
+
+            <h4>Can the widget be added to our current recruitment portal?</h4>
+            <p>Yes. IT can drop it into any internal web page with a single line of HTML. It adapts to your existing layout and avoids style conflicts.</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section id="section-6" class="section reveal">
+      <div class="container">
+        <details class="glass expander">
+          <summary class="expander-summary">
+            <span class="section-label">Section 6</span>
+            <h2>Presentation Slide Content</h2>
+            <p>8 slides with headlines, bullets, and speaker notes.</p>
+          </summary>
+          <div class="expander-content">
+            <h3>Slide Deck: Resume Parser - Recruiting Team Briefing</h3>
+
+            <h4>Slide 1 - Title</h4>
+            <p><strong>Resume Parser</strong> - AI-powered candidate profiling, fast, accurate, and 100% private.</p>
+            <p><em>Speaker note:</em> Set the scene. This is about giving recruiters back time and consistency, not a technology demo.</p>
+
+            <h4>Slide 2 - The Problem We're Solving</h4>
+            <ul>
+              <li>Average recruiter spends 7-10 minutes reviewing one resume before making a decision.</li>
+              <li>Every recruiter extracts different details in a different format.</li>
+              <li>GDPR fields require separate manual entry.</li>
+              <li>Resumes in other languages create extra delay.</li>
+            </ul>
+            <p><em>Speaker note:</em> Validate the pain before showing the solution. Ask the audience which point resonates most.</p>
+
+            <h4>Slide 3 - What the Resume Parser Does</h4>
+            <ul>
+              <li>Reads PDF, Word, and plain text resumes automatically.</li>
+              <li>Extracts 30+ fields including skills, salary, availability, and GDPR consent.</li>
+              <li>Translates non-English resumes to English automatically.</li>
+              <li>All processing happens on internal servers with no external data transfer.</li>
+            </ul>
+            <p><em>Speaker note:</em> Emphasize internal processing, since legal and HR leadership typically ask this first.</p>
+
+            <h4>Slide 4 - Three Modes for Every Situation</h4>
+            <div class="table-wrap">
+              <table class="compare-table">
+                <thead>
+                  <tr><th>Mode</th><th>Time</th><th>What you get</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>Fast</td><td>~5 s</td><td>Name, contact info, job title</td></tr>
+                  <tr><td>Normal</td><td>~15 s</td><td>Full profile: skills, salary, availability, GDPR</td></tr>
+                  <tr><td>Advanced</td><td>~30 s</td><td>Full profile plus complete work history and education</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p><em>Speaker note:</em> Normal covers most daily needs. Fast supports high-volume days. Advanced is for interview prep.</p>
+
+            <h4>Slide 5 - Ask the AI Anything</h4>
+            <ul>
+              <li>After parsing, type any question about the candidate.</li>
+              <li>Has this person led a team?</li>
+              <li>What's their notice period?</li>
+              <li>Do they have SAP experience?</li>
+              <li>Answers are based only on the uploaded resume.</li>
+            </ul>
+            <p><em>Speaker note:</em> This usually creates the strongest live-demo reaction. Show it live when possible.</p>
+
+            <h4>Slide 6 - Built-In GDPR Protection</h4>
+            <ul>
+              <li>Consent status, consent date, and retention notes are captured from the resume.</li>
+              <li>No manual data entry required.</li>
+              <li>Fields appear in every Normal and Advanced profile.</li>
+            </ul>
+            <p><em>Speaker note:</em> Compliance fields are extracted for speed, but still require recruiter review.</p>
+
+            <h4>Slide 7 - Fits Into Your Existing Workflow</h4>
+            <ul>
+              <li>Available as a standalone browser app.</li>
+              <li>Can be embedded into the current recruitment portal with no rebuild.</li>
+              <li>Works with any candidate, any file format, and any language.</li>
+            </ul>
+            <p><em>Speaker note:</em> Emphasize this to remove the "another login" objection.</p>
+
+            <h4>Slide 8 - Next Steps</h4>
+            <ul>
+              <li>Access the tool at the internal URL.</li>
+              <li>Try Normal mode on the next five incoming CVs.</li>
+              <li>Share feedback with the team contact by target date.</li>
+              <li>For portal embed, raise a ticket with IT (one-day setup).</li>
+            </ul>
+            <p><em>Speaker note:</em> Close with a simple low-risk first action.</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section id="section-7" class="section section-cta reveal">
+      <div class="container">
+        <details class="glass expander">
+          <summary class="expander-summary">
+            <span class="section-label">Section 7</span>
+            <h2>Comparison Table</h2>
+            <p>Fast vs Normal vs Advanced plus old workflow vs Resume Parser.</p>
+          </summary>
+          <div class="expander-content">
+            <h3>Parse Mode Comparison</h3>
+            <div class="table-wrap">
+              <table class="compare-table">
+                <thead>
+                  <tr>
+                    <th>Capability</th>
+                    <th>Fast</th>
+                    <th>Normal</th>
+                    <th>Advanced</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>Approximate time</td><td>~5 seconds</td><td>~15 seconds</td><td>~30 seconds</td></tr>
+                  <tr><td>Name and contact info</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+                  <tr><td>Current job title</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+                  <tr><td>Normalized job title</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+                  <tr><td>Skills with proficiency</td><td>No</td><td>Yes</td><td>Yes</td></tr>
+                  <tr><td>Salary (current and expected)</td><td>No</td><td>Yes</td><td>Yes</td></tr>
+                  <tr><td>Years of experience</td><td>No</td><td>Yes</td><td>Yes</td></tr>
+                  <tr><td>Notice period and availability</td><td>No</td><td>Yes</td><td>Yes</td></tr>
+                  <tr><td>Relocation and travel willingness</td><td>No</td><td>Yes</td><td>Yes</td></tr>
+                  <tr><td>Languages spoken</td><td>No</td><td>Yes</td><td>Yes</td></tr>
+                  <tr><td>GDPR consent fields</td><td>No</td><td>Yes</td><td>Yes</td></tr>
+                  <tr><td>Recruiter notes (best project, strengths)</td><td>No</td><td>Yes</td><td>Yes</td></tr>
+                  <tr><td>Full work history timeline</td><td>No</td><td>No</td><td>Yes</td></tr>
+                  <tr><td>Full education timeline</td><td>No</td><td>No</td><td>Yes</td></tr>
+                  <tr><td>Confidence score</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+                  <tr><td>AI chat available after parse</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+                  <tr><td>Best use case</td><td>Quick identity check, high-volume screening</td><td>Everyday candidate profiling</td><td>Interview prep, shortlist building</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h3>Old Workflow vs Resume Parser (Normal)</h3>
+            <div class="table-wrap">
+              <table class="compare-table">
+                <thead>
+                  <tr>
+                    <th>Area</th>
+                    <th>Manual review</th>
+                    <th>Resume Parser (Normal)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>Time per resume</td><td>7-10 minutes</td><td>~15 seconds</td></tr>
+                  <tr><td>Data format</td><td>Each recruiter's own notes</td><td>Consistent 30+ field profile</td></tr>
+                  <tr><td>GDPR fields</td><td>Manual entry</td><td>Captured automatically</td></tr>
+                  <tr><td>Non-English resumes</td><td>Manual translation required</td><td>Auto-translated to English</td></tr>
+                  <tr><td>Follow-up questions</td><td>Re-read the document</td><td>Ask the AI in plain English</td></tr>
+                  <tr><td>Data privacy</td><td>Depends on tool used</td><td>100% on-premises, no external transfer</td></tr>
+                  <tr><td>Confidence indicator</td><td>None</td><td>Confidence score (0-1) per parse</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>CV PRISM - AI Powered CV Intelligence</p>
+      <p>Designed for recruiting teams</p>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
